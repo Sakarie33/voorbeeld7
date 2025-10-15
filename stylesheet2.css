@@ -1,0 +1,168 @@
+body {
+    font-family: Calibri, Arial, sans-serif;
+    text-align: justify;
+    color: #000;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0 10%;
+}
+
+/* Navigatie */
+nav {
+    background-color: #e0f7fa;
+    padding: 1em;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin-right: 15px;
+}
+
+nav a {
+    font-style: italic;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: teal;
+}
+
+/* Algemene lijsten */
+ul {
+    list-style-type: "★ ";
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+ol {
+    list-style-type: upper-roman;
+}
+
+/* Paragrafen */
+p {
+    font-family: "Times New Roman", serif;
+    line-height: 1.6;
+}
+
+/* Hoofdtitel */
+h1 {
+    font-size: 50px;
+    text-shadow: 5px 2px 3px #ff0000;
+    background-color: #aaa;
+    color: brown;
+    text-align: center;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+/* Sectietitels binnen article */
+article h2 {
+    font-size: 30px;
+    background-color: #ccc;
+    padding: 5px;
+    border-left: 5px solid teal;
+}
+
+/* Speciale klassen */
+.vetgedrukt {
+    font-weight: bold;
+}
+
+.lijn {
+    text-decoration: underline;
+}
+
+/* Festivalafbeelding */
+#festivalFoto {
+    text-align: center;
+    margin-top: 20px;
+}
+
+#festivalImage {
+    width: 60%;
+    border: 5px solid cornflowerblue;
+    border-radius: 20px;
+    box-shadow: 10px 10px 15px rgba(100, 149, 237, 0.5);
+}
+
+/* Footer */
+footer {
+    font-variant: small-caps;
+    text-align: center;
+    background-color: pink;
+    color: #0000ff;
+    padding: 20px;
+    margin-top: 40px;
+    border-radius: 10px;
+}
+
+/* Line-up sectie */
+#line-up-sec p {
+    text-transform: uppercase;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table, th, td {
+    border: 2px solid teal;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 20px;
+    color: teal;
+}
+
+thead {
+    background-color: #e0f2f1;
+}
+
+tbody tr:nth-child(even) {
+    background-color: black;
+    border-collapse: collapse;
+}
+tr:last-child {
+    background-color: #ccc;
+}
+caption {
+    caption-side: bottom;
+}
+td:nth-child(odd) {
+    background-color: pink;
+}
+td:nth-child(even) {
+    background-color: hotpink
+}
+th {
+    background-color: black;
+    color: white;
+}
+#table line-uptr:last-child {
+    background-color: #ccc;
+    color: #aaa
+}
+
+#table line-up td:first-child {
+    font-weight: bold;
+    
+}

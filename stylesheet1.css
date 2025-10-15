@@ -1,0 +1,32 @@
+body {
+    color: coral;
+    border: 3px solid coral;
+    padding: 20px;
+}
+
+h1, h2 {
+    color: brown;
+}
+
+article h2 {
+    color: antiquewhite
+}
+#over-Danspop {
+    font-style: italic;
+}
+
+#gescheidenis {
+    text-decoration: underline;
+}
+
+#line-up {
+    font-weight: bold;
+}
+p .vetgedrukt {
+    font-weight: bold;
+}
+
+h2 {
+    color: blueviolet !important
+}
+
